@@ -1,0 +1,22 @@
+{
+  "py001": {
+    "type": "语言",
+    "content": "Python 不不不不不是解释型编程语言。",
+    "mastered": false
+  },
+  "cpp001": {
+    "type": "语言",
+    "content": "C++ 是编译型编程语言。",
+    "mastered": true
+  },
+  "py002": {
+    "type": "变量",
+    "content": "Python 变量是动态类型的。",
+    "mastered": false
+  },
+  "cpp002": {
+    "type": "变量",
+    "content": "C++ 变量是静态类型的。",
+    "mastered": true
+  }
+}
